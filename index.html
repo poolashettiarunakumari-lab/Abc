@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Education Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+        .course-box {
+            background: white;
+            padding: 20px;
+            margin: 15px;
+            display: inline-block;
+            width: 200px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+        button {
+            padding: 8px 15px;
+            background: #27ae60;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bright Future Academy</h1>
+    <p>Learn Today, Lead Tomorrow</p>
+</header>
+
+<nav>
+    <a href="#courses">Courses</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="course-box">
+        <h3>Mathematics</h3>
+        <p>Basic to Advanced Math</p>
+        <button onclick="enroll()">Enroll</button>
+    </div>
+
+    <div class="course-box">
+        <h3>Science</h3>
+        <p>Physics, Chemistry, Biology</p>
+        <button onclick="enroll()">Enroll</button>
+    </div>
+
+    <div class="course-box">
+        <h3>Computer</h3>
+        <p>Programming & IT Skills</p>
+        <button onclick="enroll()">Enroll</button>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide quality education to help students achieve success.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@brightfuture.com</p>
+    <p>Phone: +123 456 7890</p>
+</section>
+
+<footer>
+    <p>© 2026 Bright Future Academy</p>
+</footer>
+
+<script>
+    function enroll() {
+        alert("Thank you for enrolling! We will contact you soon.");
+    }
+</script>
+
+</body>
+</html>
